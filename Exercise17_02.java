@@ -24,9 +24,8 @@ public class Exercise17_02 {
         Date currentTime = new Date();
         double value = 5.5;
 
-        // PART 1: WRITE DATA
         try (DataOutputStream output =
-                     new DataOutputStream(new FileOutputStream("Exercise17_02.dat"))) {
+            new DataOutputStream(new FileOutputStream("Exercise17_02.dat"))) {
 
             // Write the array of integers
             for (int num : numbers) {
@@ -42,9 +41,8 @@ public class Exercise17_02 {
 
         System.out.println("Data written to Exercise17_02.dat");
 
-        // PART 2: READ DATA
         try (DataInputStream input =
-                     new DataInputStream(new FileInputStream("Exercise17_02.dat"))) {
+            new DataInputStream(new FileInputStream("Exercise17_02.dat"))) {
 
             // Read the array of integers
             int[] readNumbers = new int[5];
